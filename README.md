@@ -14,7 +14,7 @@
 
 <br>
 
-I'm a physics graduate (BSc Honours, University of Khartoum · ICTP Diploma studies) living in Trieste. I'm drawn to **high-energy physics and cosmology**, and I like to understand things by building them: a string worldsheet on paper, a proton in Pygame, a voice assistant on a board smaller than a credit card.
+I'm a physics graduate (BSc Honours, University of Khartoum · ICTP Diploma studies) living in Trieste. I'm drawn to **high-energy physics and cosmology**, and I like to understand things by building them: a string worldsheet on paper, a proton in Pygame, a voice assistant on a board.
 
 <br>
 
