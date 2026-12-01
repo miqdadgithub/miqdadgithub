@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="1100" height="230">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .05"/></feComponentTransfer></filter></defs>
+<rect x=".5" y=".5" width="1099" height="229" rx="14" fill="#fffefb" stroke="#e3ded7"/>
+<rect x=".5" y=".5" width="1099" height="229" rx="14" filter="url(#grain)"/>
+<text x="48" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.2" fill="#5f594e"><tspan fill="#924531" font-weight="700">STARTUP</tspan> · FOUNDER · TRIESTE</text>
+<text x="48" y="112" font-family="Georgia, serif" font-size="40" letter-spacing="-1.5" fill="#292822">Baskettele</text>
+<text x="48" y="152" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#5f594e">A week of meals that fits your budget, priced in</text>
+<text x="48" y="176" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#5f594e">whole packs. Offline, no account, with an exact optimiser.</text>
+<g transform="translate(700 26)">
+  <path d="M40 18v134h262" fill="none" stroke="#a38d77" stroke-width=".9"/>
+  <path d="M40 120h262M40 52h262" fill="none" stroke="#a38d77" stroke-width=".6" stroke-dasharray="2 4"/>
+  <path d="M62 120C130 116 210 96 282 52" fill="none" stroke="#924531" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="320" stroke-dashoffset="320">
+    <animate attributeName="stroke-dashoffset" values="320;0;0" keyTimes="0;.35;1" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="62" cy="120" r="4" fill="#924531"/><circle cx="282" cy="52" r="4" fill="#924531"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#5f594e">
+    <text x="70" y="140">4 dishes · €27.00</text>
+    <text x="276" y="40" text-anchor="end">14 dishes · €33.21</text>
+    <text x="171" y="174" text-anchor="middle">more variety →</text>
+    <text x="22" y="86" text-anchor="middle" transform="rotate(-90 22 86)">weekly cost →</text>
+  </g>
+</g>
+</svg>

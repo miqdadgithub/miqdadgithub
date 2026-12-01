@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="1100" height="230">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .05"/></feComponentTransfer></filter></defs>
+<rect x=".5" y=".5" width="1099" height="229" rx="14" fill="#fffefb" stroke="#e3ded7"/>
+<rect x=".5" y=".5" width="1099" height="229" rx="14" filter="url(#grain)"/>
+<style>
+.trace{fill:none;stroke:#924531;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:.18 1.2;opacity:0;animation:pulse 4.8s linear infinite}
+.s1{animation-delay:.9s}.s2{animation-delay:1.8s}
+@keyframes pulse{0%{opacity:0;stroke-dashoffset:.18}3%,15%{opacity:.9}18%,100%{opacity:0;stroke-dashoffset:-1}}
+@media (prefers-reduced-motion: reduce){.trace{animation:none}}
+</style><text x="48" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.2" fill="#5f594e"><tspan fill="#924531" font-weight="700">SIM</tspan> · PYTHON · PYGAME</text>
+<text x="48" y="112" font-family="Georgia, serif" font-size="40" letter-spacing="-1.5" fill="#292822">Quarks on springs</text>
+<text x="48" y="152" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#5f594e">A toy model of confinement: quarks tied by a</text>
+<text x="48" y="176" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#5f594e">modified Yukawa potential. Kick one, watch it return.</text><g transform="translate(640 30) scale(1)">
+<path d="M 51,28 L 204,44" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(127.5 36.0) rotate(6.0)"/>
+<path class="trace s0" d="M 51,28 L 204,44" pathLength="1"/>
+<path d="M 51,142 L 204,125" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(127.5 133.5) rotate(-6.3)"/>
+<path class="trace s0" d="M 51,142 L 204,125" pathLength="1"/>
+<path d="M 204,44 L 204,125" fill="none" stroke="#924531" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path class="trace s1" d="M 204,44 L 204,125" pathLength="1"/>
+<path d="M 204,44 L 357,28" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(280.5 36.0) rotate(-6.0)"/>
+<path class="trace s2" d="M 204,44 L 357,28" pathLength="1"/>
+<path d="M 204,125 L 357,142" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(280.5 133.5) rotate(6.3)"/>
+<path class="trace s2" d="M 204,125 L 357,142" pathLength="1"/>
+<circle cx="204" cy="44" r="3.15" fill="#924531"/>
+<circle cx="204" cy="125" r="3.15" fill="#924531"/>
+<text x="33" y="27" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">n</text>
+<text x="33" y="146" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">p</text>
+<text x="375" y="27" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">p</text>
+<text x="375" y="146" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">n</text>
+<text x="228" y="89" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#924531">π⁻</text>
+</g>
+</svg>

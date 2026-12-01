@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="1100" height="230">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .05"/></feComponentTransfer></filter></defs>
+<rect x=".5" y=".5" width="1099" height="229" rx="14" fill="#fffefb" stroke="#e3ded7"/>
+<rect x=".5" y=".5" width="1099" height="229" rx="14" filter="url(#grain)"/>
+<style>
+.trace{fill:none;stroke:#924531;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:.18 1.2;opacity:0;animation:pulse 4.8s linear infinite}
+.s1{animation-delay:.9s}.s2{animation-delay:1.8s}
+@keyframes pulse{0%{opacity:0;stroke-dashoffset:.18}3%,15%{opacity:.9}18%,100%{opacity:0;stroke-dashoffset:-1}}
+@media (prefers-reduced-motion: reduce){.trace{animation:none}}
+</style><text x="48" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.2" fill="#5f594e"><tspan fill="#924531" font-weight="700">NEXT</tspan> · WHERE I'M HEADING</text>
+<text x="48" y="112" font-family="Georgia, serif" font-size="40" letter-spacing="-1.5" fill="#292822">Neutrinos, and what they hide</text>
+<text x="48" y="152" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#5f594e">Neutrino masses and oscillations as a window</text>
+<text x="48" y="176" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#5f594e">beyond the Standard Model, close to experiment.</text><g transform="translate(640 30) scale(1)">
+<path d="M 51,39 L 184,47" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(117.5 43.0) rotate(3.4)"/>
+<path class="trace s0" d="M 51,39 L 184,47" pathLength="1"/>
+<path d="M 51,128 L 228,121" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(139.5 124.5) rotate(-2.3)"/>
+<path class="trace s0" d="M 51,128 L 228,121" pathLength="1"/>
+<path d="M 184,47 C 179.64,52.38 180.86,54.43 187.67,53.17 C 194.48,51.90 195.70,53.96 191.33,59.33 C 186.97,64.71 188.19,66.77 195.00,65.50 C 201.81,64.23 203.03,66.29 198.67,71.67 C 194.30,77.04 195.52,79.10 202.33,77.83 C 209.14,76.57 210.36,78.62 206.00,84.00 C 201.64,89.38 202.86,91.43 209.67,90.17 C 216.48,88.90 217.70,90.96 213.33,96.33 C 208.97,101.71 210.19,103.77 217.00,102.50 C 223.81,101.23 225.03,103.29 220.67,108.67 C 216.30,114.04 217.52,116.10 224.33,114.83 C 231.14,113.57 232.36,115.62 228.00,121.00" fill="none" stroke="#924531" stroke-width="1.5" stroke-linecap="round"/>
+<path class="trace s1" d="M 184,47 C 179.64,52.38 180.86,54.43 187.67,53.17 C 194.48,51.90 195.70,53.96 191.33,59.33 C 186.97,64.71 188.19,66.77 195.00,65.50 C 201.81,64.23 203.03,66.29 198.67,71.67 C 194.30,77.04 195.52,79.10 202.33,77.83 C 209.14,76.57 210.36,78.62 206.00,84.00 C 201.64,89.38 202.86,91.43 209.67,90.17 C 216.48,88.90 217.70,90.96 213.33,96.33 C 208.97,101.71 210.19,103.77 217.00,102.50 C 223.81,101.23 225.03,103.29 220.67,108.67 C 216.30,114.04 217.52,116.10 224.33,114.83 C 231.14,113.57 232.36,115.62 228.00,121.00" pathLength="1"/>
+<path d="M 184,47 L 357,31" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(270.5 39.0) rotate(-5.3)"/>
+<path class="trace s2" d="M 184,47 L 357,31" pathLength="1"/>
+<path d="M 228,121 L 357,144" fill="none" stroke="#867c72" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M -4.5,-3.5 L 4.5,0 L -4.5,3.5 Z" fill="#867c72" transform="translate(292.5 132.5) rotate(10.1)"/>
+<path class="trace s2" d="M 228,121 L 357,144" pathLength="1"/>
+<circle cx="184" cy="47" r="3.15" fill="#924531"/>
+<circle cx="228" cy="121" r="3.15" fill="#924531"/>
+<text x="32" y="39" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">ν<tspan baseline-shift='sub' font-size='11'>μ</tspan></text>
+<text x="33" y="133" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">e⁻</text>
+<text x="377" y="31" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">ν<tspan baseline-shift='sub' font-size='11'>μ</tspan></text>
+<text x="375" y="148" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#867c72">e⁻</text>
+<text x="233" y="85" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#924531">Z⁰</text>
+</g>
+</svg>
