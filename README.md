@@ -91,4 +91,3 @@ I'm a physics graduate (BSc Honours, University of Khartoum · ICTP Diploma stud
 
 <br>
 
-<p align="center"><sub>Trieste, Italy · Last updated December 2026 · Art drawn to match <a href="https://miqdadgithub.github.io/MYportfolio/">my website</a></sub></p>
