@@ -18,7 +18,7 @@ I'm a recent physics graduate. Most of what's here started as *"I wonder how thi
 - 🪐 [**Solar-system simulation**](https://github.com/miqdadgithub/SolarSystem-Simulation): planets, moons and an asteroid belt in Pygame.
 - 🎵 [**Markov-chain lyrics**](https://github.com/miqdadgithub/MarkovChain-Music): learns which word follows which, then writes new lines.
 - 🧩 [**Sudoku solver**](https://github.com/miqdadgithub/sudokuSolver) and [**tic-tac-toe AI**](https://github.com/miqdadgithub/TicTacToe-AI): small early puzzles.
-- 🌐 Websites for [Gaza Students Beyond Borders](https://github.com/miqdadgithub/GSBB-SITE) and an [archive of physicist Mahjoub Taha's work](https://github.com/miqdadgithub/MahjobTahaWebsite).
+- 🌐 Websites for [Gaza Students Beyond Borders](https://github.com/miqdadgithub/GSBB-SITE) and an [archive of physicist Mahjoub Taha's work](https://github.com/miqdadgithub/MahjobTahaWebsite)(under production).
 
 <details>
 <summary><b>A bit more about the physics side</b></summary>
