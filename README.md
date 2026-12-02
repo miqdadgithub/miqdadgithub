@@ -2,10 +2,10 @@
 
 ```python
 me = {
-    "studied":     "Physics (BSc), University of Khartoum",
+    "studied":     "BSc Physics, Khartoum",
     "lives_in":    "Trieste, Italy",
-    "likes":       ["physics", "simulations", "small hardware", "learning by building"],
-    "looking_for": "a startup team where I can build things and learn fast",
+    "likes":       ["physics", "simulations", "hardware"],
+    "looking_for": "a startup team to build with",
 }
 ```
 
